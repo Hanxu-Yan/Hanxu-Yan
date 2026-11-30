@@ -1,6 +1,6 @@
 ### Hi, I'm Hanxu Yan 👋
 
-I work at the intersection of AI and database systems.
+I’m a database researcher exploring how language models can help us query and analyze data.
 
 My current focus is semantic databases, where I study how to combine semantic understanding with efficient query processing over structured and unstructured data. I’m also interested in LLM-based query optimization and reliable data-analysis agents.
 
