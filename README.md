@@ -1,6 +1,6 @@
 ### Hi, I'm Hanxu Yan 👋
 
-I’m a researcher exploring how database systems and large language models (LLMs) can work together.
+I'm a researcher who keeps wondering what databases and LLMs could do if they really worked together, and I spend most of my time trying to find out.
 
 My current focus is semantic databases, where I study how to combine semantic understanding with efficient query processing over structured and unstructured data. I’m also interested in LLM-based query optimization and reliable data-analysis agents.
 
